@@ -48,7 +48,9 @@ Ensuring that data is backed up periodically. If program is via web, could pay f
 * [Django Reference](https://www.djangoproject.com/)
 * [HTML/CSS Reference](http://www.w3schools.com/)
 * [Data Modeling 101 ](http://www.agiledata.org/essays/dataModeling101.html)
- 
+
+## Todo list for contributing
+[Todo list](files/todo.pdf "ToDo PDF")
 
    
   
